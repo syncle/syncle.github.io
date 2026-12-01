@@ -6,7 +6,7 @@
                 "language": "international",
                 "type": "conference",
                 "title": "Frugal-GS: Democratizing Large-Scale 3DGS Training via Locality-Diversity Aware Image Reordering and Attribute-wise Sparse Adam",
-                "author": ["Dawoon_Jeong", "Donghyun Lee", "Soonho Kim", "Jaesik Park", "Jae W. Lee", "Hongil Yoon"],
+                "author": ["Dawoon Jeong", "Donghyun Lee", "Soonho Kim", "Jaesik Park", "Jae W. Lee", "Hongil Yoon"],
                 "venue": "The 41st Annual AAAI Conference on Artificial Intelligence (<b>AAAI</b>)",
                 "image": "publications/data/27_aaai.jpg"
             },
