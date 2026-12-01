@@ -5,6 +5,14 @@
             {
                 "language": "international",
                 "type": "conference",
+                "title": "Frugal-GS: Democratizing Large-Scale 3DGS Training via Locality-Diversity Aware Image Reordering and Attribute-wise Sparse Adam",
+                "author": ["Dawoon_Jeong", "Donghyun Lee", "Soonho Kim", "Jaesik Park", "Jae W. Lee", "Hongil Yoon"],
+                "venue": "The 41st Annual AAAI Conference on Artificial Intelligence (<b>AAAI</b>)",
+                "image": "publications/data/27_aaai.jpg"
+            },
+            {
+                "language": "international",
+                "type": "conference",
                 "title": "Distractor-Aware COLMAP-Free 3D Gaussian Splatting",
                 "author": ["Namtae Kim", "Haebeom Jung", "Jaesik Park"],
                 "venue": "Winter Conf. on Applications of Computer Vision (<b>WACV</b>)",
@@ -47,11 +55,12 @@
             {
                 "language": "international",
                 "type": "arxiv",
-                "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
-                "author": ["Minhyuk Hwang", "Joonghyuk Shin", "Jaesik Park"],
-                "venue": "2611.XXXXX (arXiv)",
-                "image": "publications/data/26_arxiv13.jpg",
-                "pdf": "https://arxiv.org/abs/2611.XXXXX"
+                "title": "RAPP3R: Reinforcing Object Relationship for Physically Plausible 3D Reconstruction",
+                "author": ["Seungwoo Yoon", "Jaeyun Jung", "Jaesik Park"],
+                "venue": "2611.40500 (arXiv)",
+                "image": "publications/data/26_arxiv16.jpg",
+                "pdf": "https://arxiv.org/abs/2611.40500",
+                "web": "https://seungwoo-yoon.github.io/rapp3r-page/"
             },
             {
                 "language": "international",
