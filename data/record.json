@@ -55,6 +55,36 @@
             {
                 "language": "international",
                 "type": "arxiv",
+                "title": "SuperArt: Articulated Object Decomposition with Consistent Superquadrics",
+                "author": ["Daeun Lee", "Minkyun Seo", "Tiago Novello", "Elisabetta Fedele", "Jaesik Park*", "Francis Engelmann*"],
+                "venue": "2612.XXXXX (arXiv)",
+                "image": "publications/data/26_arxiv14.jpg",
+                "comment": "(*Joint corrresponding authors)",
+                "pdf": "https://arxiv.org/abs/2612.XXXXX"
+            },
+            {
+                "language": "international",
+                "type": "arxiv",
+                "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+                "author": ["Minhyuk Hwang", "Joonghyuk Shin", "Jaesik Park"],
+                "venue": "2611.XXXXX (arXiv)",
+                "image": "publications/data/26_arxiv13.jpg",
+                "pdf": "https://arxiv.org/abs/2611.XXXXX",
+                "web": "https://sisyphm.com/pokeworld-page/"
+            },
+            {
+                "language": "international",
+                "type": "arxiv",
+                "title": "WildFlow: Monocular Dynamic SLAM via Online Flow Residual Learning",
+                "author": ["Namtae Kim", "Haebeom Jung", "Jaesik Park"],
+                "venue": "2612.03881 (arXiv)",
+                "image": "publications/data/26_arxiv15.jpg",
+                "pdf": "https://arxiv.org/abs/2612.03881",
+                "web": "https://knt0613pow.github.io/WildFlow/"
+            },
+            {
+                "language": "international",
+                "type": "arxiv",
                 "title": "RAPP3R: Reinforcing Object Relationship for Physically Plausible 3D Reconstruction",
                 "author": ["Seungwoo Yoon", "Jaeyun Jung", "Jaesik Park"],
                 "venue": "2611.40500 (arXiv)",
