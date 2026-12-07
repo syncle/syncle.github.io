@@ -105,11 +105,12 @@ def format_authors(authors) -> str:
     return re.sub(r"(Jaesik Park\*?†?)", r"<b>\1</b>", escaped)
 
 
-def generate_bibtex(item: dict, year: str) -> str:
+def get_bibtex_key(item: dict, year: str) -> str:
     if item.get("bibtex"):
-        return str(item["bibtex"])
+        m = re.search(r"@\w+\s*\{\s*([^,\s]+)\s*,", str(item["bibtex"]))
+        if m:
+            return m.group(1)
 
-    pub_type = str(item.get("type", "conference")).lower()
     title_clean = strip_html(item.get("title", ""))
     venue_clean = strip_html(item.get("venue", ""))
     authors = item.get("author", [])
@@ -119,7 +120,18 @@ def generate_bibtex(item: dict, year: str) -> str:
     first_word = re.sub(r"[^A-Za-z0-9]", "", title_clean.split()[0]) if title_clean else "Paper"
     venue_match = re.search(r"\(([^)]+)\)", venue_clean)
     venue_short = re.sub(r"[^A-Za-z0-9]", "", venue_match.group(1)) if venue_match else "arXiv"
-    cite_key = f"{first_author}_{first_word}_{venue_short}_{year}"
+    return f"{first_author}_{first_word}_{venue_short}_{year}"
+
+
+def generate_bibtex(item: dict, year: str, cite_key: str | None = None) -> str:
+    if item.get("bibtex"):
+        return str(item["bibtex"])
+
+    pub_type = str(item.get("type", "conference")).lower()
+    title_clean = strip_html(item.get("title", ""))
+    venue_clean = strip_html(item.get("venue", ""))
+    authors = item.get("author", [])
+    cite_key = cite_key or get_bibtex_key(item, year)
 
     clean_authors = [re.sub(r"[*†]", "", strip_html(a)).strip() for a in authors]
     author_field = " and ".join(clean_authors)
@@ -357,7 +369,7 @@ def bake_publications_html(
         "Others": 0,
     }
     year_sections_html = []
-    bib_counter = 0
+    seen_bib_ids: dict[str, int] = {}
 
     for year in sorted_years:
         year_obj = raw_data.get(year)
@@ -371,8 +383,13 @@ def bake_publications_html(
 
         cards_html = []
         for item in intl_papers:
-            bib_counter += 1
-            bib_id = f"bibtex-item-{bib_counter}"
+            cite_key = get_bibtex_key(item, str(year))
+            safe_key = re.sub(r"[^A-Za-z0-9_-]", "_", cite_key)
+            base_bib_id = f"bibtex-item-{safe_key}"
+            dup_count = seen_bib_ids.get(base_bib_id, 0) + 1
+            seen_bib_ids[base_bib_id] = dup_count
+            bib_id = base_bib_id if dup_count == 1 else f"{base_bib_id}_{dup_count}"
+
             tags = infer_keywords(item)
 
             counts["all"] += 1
@@ -399,7 +416,7 @@ def bake_publications_html(
 
             kw_badges_html = build_keyword_badges_html(tags)
             links_html = build_links_html(item, bib_id)
-            bibtex_text = generate_bibtex(item, str(year))
+            bibtex_text = generate_bibtex(item, str(year), cite_key=cite_key)
             bibtex_html = (
                 f'<div id="{bib_id}" class="collapse mt-2 text-start">'
                 f"<pre>{html.escape(bibtex_text)}</pre></div>"
