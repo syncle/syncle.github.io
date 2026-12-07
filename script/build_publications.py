@@ -163,9 +163,43 @@ def build_keyword_badges_html(tags: list[str]) -> str:
 def build_links_html(item: dict, bib_id: str) -> str:
     parts = []
 
-    github_html = item.get("github")
-    if github_html:
-        parts.append(f'<div class="mb-2">{github_html}</div>')
+    github_val = item.get("github")
+    if github_val:
+        gh_str = str(github_val).strip()
+        repo_match = re.search(r"github\.com/([^/#?\"']+/?[^/#?\"']*)", gh_str)
+        if not repo_match and not gh_str.startswith("<"):
+            repo_match = re.match(r"^([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+)", gh_str)
+
+        if repo_match:
+            repo_slug = re.sub(r"/(forks?|stargazers)$", "", repo_match.group(1).rstrip("/"))
+            repo_url = f"https://github.com/{repo_slug}"
+            fork_url = f"{repo_url}/fork"
+
+            star_svg = (
+                '<svg aria-hidden="true" viewBox="0 0 16 16" width="14" height="14" fill="currentColor">'
+                '<path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279'
+                'l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79'
+                'l.72-4.192L.814 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"></path>'
+                "</svg>"
+            )
+            fork_svg = (
+                '<svg aria-hidden="true" viewBox="0 0 16 16" width="14" height="14" fill="currentColor">'
+                '<path d="M5 5.372v.878c0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75v-.878a2.25 2.25 0 1 1 1.5 0v.878'
+                "a2.25 2.25 0 0 1-2.25 2.25h-1.5v2.128a2.251 2.251 0 1 1-1.5 0V8.5h-1.5A2.25 2.25 0 0 1 3.5 6.25v-.878"
+                'a2.25 2.25 0 1 1 1.5 0ZM5 3.25a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Zm6.75.75a.75.75 0 1 0 0-1.5'
+                '.75.75 0 0 0 0 1.5Zm-3 8.75a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Z"></path>'
+                "</svg>"
+            )
+
+            gh_buttons = (
+                '<div class="d-inline-flex align-items-center gap-2 mb-2">'
+                f'<a class="gh-action-btn" href="{html.escape(repo_url)}" target="_blank" rel="noopener noreferrer">'
+                f'{star_svg}<span>Star</span></a>'
+                f'<a class="gh-action-btn" href="{html.escape(fork_url)}" target="_blank" rel="noopener noreferrer">'
+                f'{fork_svg}<span>Fork</span></a>'
+                "</div>"
+            )
+            parts.append(gh_buttons)
 
     link_specs = [
         ("web", "Project Page"),
@@ -220,6 +254,25 @@ def bake_publications_html(
         padding: 0.75rem;
         white-space: pre-wrap;
         word-break: break-word;
+      }
+      .gh-action-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.35rem;
+        padding: 0.25rem 0.65rem;
+        font-size: 0.85rem;
+        font-weight: 600;
+        color: #24292f;
+        background-color: #f6f8fa;
+        border: 1px solid rgba(31, 35, 40, 0.18);
+        border-radius: 0.375rem;
+        text-decoration: none;
+        line-height: 1.4;
+      }
+      .gh-action-btn:hover {
+        background-color: #eef1f4;
+        color: #24292f;
+        border-color: rgba(31, 35, 40, 0.28);
       }
       /* 1. Pastel Coral Pink - 3DRecon */
       .pastel-tag-3DRecon {
@@ -380,9 +433,6 @@ def bake_publications_html(
         year_sections_html.append(year_block)
 
     filter_script = r"""
-<!-- GitHub Buttons JS -->
-<script async defer src="https://buttons.github.io/buttons.js"></script>
-
 <!-- Keyword & Search Visibility Filter Script -->
 <script>
   document.addEventListener("DOMContentLoaded", function () {
