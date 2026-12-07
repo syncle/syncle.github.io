@@ -14,6 +14,10 @@
     <!-- Custom Fonts -->
     <link href="https://fonts.googleapis.com/css?family=Lato:300,400,700,300italic,400italic,700italic" rel="stylesheet" type="text/css">
     <style>
+      html, body {
+        max-width: 100%;
+        overflow-x: hidden;
+      }
       .pub-card pre {
         background-color: #f8f9fa;
         border: 1px solid #dee2e6;
@@ -65,6 +69,21 @@
         box-shadow: 0 0 0 0.2rem #2c3e50;
         font-weight: 700;
       }
+      @media (max-width: 991.98px) {
+        #pub-filter-bar {
+          width: 100%;
+          max-width: 100%;
+        }
+        #pub-filter-bar > div {
+          max-width: 100% !important;
+          width: 100%;
+        }
+        .pub-card h4,
+        .pub-card p {
+          overflow-wrap: anywhere;
+          word-break: break-word;
+        }
+      }
     </style>
 </head>
 
@@ -105,7 +124,7 @@
 
     <!-- Keyword Filter Buttons (Custom Pastel Palette) & Search Box -->
     <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mt-4" id="pub-filter-bar">
-      <div role="group" aria-label="Publication Keyword Filter">
+      <div class="flex-wrap" role="group" aria-label="Publication Keyword Filter">
         <button type="button" class="btn btn-light btn-sm pub-filter-btn active me-1 mb-1" data-filter="all">All (139)</button>
         <button type="button" class="btn btn-sm pub-filter-btn pastel-tag-3DRecon me-1 mb-1" data-filter="3DRecon">3D Reconstruction (82)</button>
         <button type="button" class="btn btn-sm pub-filter-btn pastel-tag-Perception me-1 mb-1" data-filter="Perception">Perception (33)</button>

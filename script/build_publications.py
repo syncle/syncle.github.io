@@ -209,6 +209,10 @@ def bake_publications_html(
     footer_html = footer_path.read_text(encoding="utf-8")
 
     minimal_style = """    <style>
+      html, body {
+        max-width: 100%;
+        overflow-x: hidden;
+      }
       .pub-card pre {
         background-color: #f8f9fa;
         border: 1px solid #dee2e6;
@@ -259,6 +263,21 @@ def bake_publications_html(
       .pub-filter-btn.active {
         box-shadow: 0 0 0 0.2rem #2c3e50;
         font-weight: 700;
+      }
+      @media (max-width: 991.98px) {
+        #pub-filter-bar {
+          width: 100%;
+          max-width: 100%;
+        }
+        #pub-filter-bar > div {
+          max-width: 100% !important;
+          width: 100%;
+        }
+        .pub-card h4,
+        .pub-card p {
+          overflow-wrap: anywhere;
+          word-break: break-word;
+        }
       }
     </style>
 </head>"""
@@ -461,7 +480,7 @@ __NAVBAR__
 
     <!-- Keyword Filter Buttons (Custom Pastel Palette) & Search Box -->
     <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mt-4" id="pub-filter-bar">
-      <div role="group" aria-label="Publication Keyword Filter">
+      <div class="flex-wrap" role="group" aria-label="Publication Keyword Filter">
         <button type="button" class="btn btn-light btn-sm pub-filter-btn active me-1 mb-1" data-filter="all">All (__COUNT_ALL__)</button>
         <button type="button" class="btn btn-sm pub-filter-btn pastel-tag-3DRecon me-1 mb-1" data-filter="3DRecon">3D Reconstruction (__COUNT_3DRECON__)</button>
         <button type="button" class="btn btn-sm pub-filter-btn pastel-tag-Perception me-1 mb-1" data-filter="Perception">Perception (__COUNT_PERCEPTION__)</button>
