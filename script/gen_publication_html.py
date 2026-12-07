@@ -2,6 +2,7 @@ import json
 from util import authorlist_to_html_text
 from gen_button import get_button_str_all
 from gen_bibtex import get_collapsed_bibtex_html
+import get_scholar_citations
 
 def write_html(file, data):
 	f = open(file, "w")

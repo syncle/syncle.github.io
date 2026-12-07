@@ -26,7 +26,7 @@ run_and_check_success "python resize_images.py"
 
 ### make html files
 run_and_check_success "python gen_index.py"
-run_and_check_success "python gen_publication_html.py"
+run_and_check_success "python build_publication_html.py"
 run_and_check_success "python gen_lab_html.py"
 run_and_check_success "python gen_button_for_project_page.py"
 run_and_check_success "python gen_headers.py"

@@ -55,21 +55,11 @@
             {
                 "language": "international",
                 "type": "arxiv",
-                "title": "SuperArt: Articulated Object Decomposition with Consistent Superquadrics",
-                "author": ["Daeun Lee", "Minkyun Seo", "Tiago Novello", "Elisabetta Fedele", "Jaesik Park*", "Francis Engelmann*"],
-                "venue": "2612.XXXXX (arXiv)",
-                "image": "publications/data/26_arxiv14.jpg",
-                "comment": "(*Joint corrresponding authors)",
-                "pdf": "https://arxiv.org/abs/2612.XXXXX"
-            },
-            {
-                "language": "international",
-                "type": "arxiv",
                 "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
                 "author": ["Minhyuk Hwang", "Joonghyuk Shin", "Jaesik Park"],
-                "venue": "2611.XXXXX (arXiv)",
+                "venue": "2612.07628 (arXiv)",
                 "image": "publications/data/26_arxiv13.jpg",
-                "pdf": "https://arxiv.org/abs/2611.XXXXX",
+                "pdf": "https://arxiv.org/abs/2612.07628",
                 "web": "https://sisyphm.com/pokeworld-page/"
             },
             {
