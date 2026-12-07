@@ -1,3 +1,53 @@
+<style>
+  /* Add vertical padding so rows connect seamlessly without gaps (no rounded corners or white borders) */
+  .students-row > div.col-md-2 {
+    padding: 20px 8px;
+  }
+
+  /* Ph.D. program: soft light green */
+  .students-row > div.phd {
+    background-color: #f5fbf7;
+  }
+
+  /* Master's program: soft light yellow */
+  .students-row > div.ms {
+    background-color: #fefdf3;
+  }
+
+  /* Bottom legend layout */
+  .course-legend {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 16px;
+    margin-top: 12px;
+    font-size: 0.9rem;
+    color: #555;
+  }
+
+  .legend-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  /* Legend color swatches: slightly richer pastel tones with border for visibility */
+  .legend-box {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    border: 1px solid rgba(0, 0, 0, 0.25);
+  }
+
+  .legend-box.phd {
+    background-color: #e3f5ea;
+  }
+
+  .legend-box.ms {
+    background-color: #fdf6cc;
+  }
+</style>
+
 <div class="container mt-4">
 	<div class="row gx-4 gy-4">
 		<div class="col-md-12 text-center">
@@ -109,8 +159,47 @@
 </div>
 <div class="container mt-4">
 	<div class="row gx-4 gy-4">
-		<h3>Members</h3>
-		<!-- AUTOGEN::Members -->
+		<h3>Admin / Postdoc</h3>
+		<!-- AUTOGEN::Admin -->
+		<!-- AUTOGEN::PostDoc -->
+	</div>
+</div>
+<div class="container mt-4">
+	<hr class="py-1">
+</div>
+<div class="container mt-4">
+	<div class="row gx-4 gy-0 students-row">
+		<h3>Students</h3>
+		<!-- AUTOGEN::Students -->
+	</div>
+	<!-- legend -->
+	<div class="course-legend">
+		<div class="legend-item">
+			<span class="legend-box phd"></span>
+			<span>Ph.D. Course</span>
+		</div>
+		<div class="legend-item">
+			<span class="legend-box ms"></span>
+			<span>Master's Course</span>
+		</div>
+	</div>
+</div>
+<div class="container mt-4">
+	<hr class="py-1">
+</div>
+<div class="container mt-4">
+	<div class="row gx-4 gy-4">
+		<h3>Researchers</h3>
+		<!-- AUTOGEN::Researchers -->
+	</div>
+</div>
+<div class="container mt-4">
+	<hr class="py-1">
+</div>
+<div class="container mt-4">
+	<div class="row gx-4 gy-4">
+		<h3>Visiting Students</h3>
+		<!-- AUTOGEN::VisitingMembers -->
 	</div>
 </div>
 <div class="container mt-4">
@@ -127,7 +216,7 @@
 </div>
 <div class="container mt-4">
 	<div class="row gx-4 gy-4">
-		<h3>Past members</h3>
+		<h3>Past Members</h3>
 		<!-- AUTOGEN::PastMembers -->
 	</div>
 </div>

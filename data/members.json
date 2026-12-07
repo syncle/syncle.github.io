@@ -1,94 +1,110 @@
 {
-	"Sion Lee": {
-		"ms_start": "2027 Spring",
-		"ms_end": "current",
-		"ms_comment": "Integrated Ph.D. student",
-		"photo": "source/members/sion.jpg",
-        "member_now": "yes"
+	"Enzo Henry": {
+		"visit_start": "2027 Spring",
+		"visit_end": "2027 Summer",
+		"visit_comment": "Visiting Master's student (École Normale Supérieure Paris-Saclay)",
+		"photo": "source/members/enzo.jpg",
+		"web": "https://www.linkedin.com/in/henry-enzo/",
+        "type": "visiting"
+	},
+	"Hugo Planchat": {
+		"visit_start": "2027 Spring",
+		"visit_end": "2027 Fall",
+		"visit_comment": "Visiting Master's student (Université Paris-Saclay)",
+		"photo": "source/members/hugo.jpg",
+		"web": "https://www.linkedin.com/in/hugo-planchat/",
+        "type": "visiting"
 	},
 	"Byungkyu Kong": {
 		"ms_start": "2027 Spring",
-		"ms_end": "current",
+		"ms_end": "",
 		"ms_comment": "Master's student",
 		"photo": "source/members/byungkyu.jpg",
-        "member_now": "yes"
-	},
-	"Kyoosuk Hwang": {
-		"ms_start": "2027 Spring",
-		"ms_end": "current",
-		"ms_comment": "Integrated Ph.D. student",
-		"photo": "source/members/kyoosuk.jpg",
-        "member_now": "yes"
-	},
-	"Minhyeok Song": {
-		"ms_start": "2027 Spring",
-		"ms_end": "current",
-		"ms_comment": "Integrated Ph.D. student",
-		"photo": "source/members/minhyeok.jpg",
-        "member_now": "yes"
+        "type": "ms"
 	},
 	"Minhyuk Hwang": {
 		"ms_start": "2027 Spring",
-		"ms_end": "current",
-		"ms_comment": "Integrated Ph.D. student",
+		"ms_end": "",
+		"ms_comment": "Master's student",
 		"photo": "source/members/minhyuk.jpg",
-		"web": "https://sisyphm.github.io/",
-        "member_now": "yes"
+		"web": "https://sisyphm.com/",
+        "type": "ms"
+	},
+	"Sion Lee": {
+		"int_start": "2027 Spring",
+		"int_end": "",
+		"int_comment": "Integrated Ph.D. student",
+		"photo": "source/members/sion.jpg",
+        "type": "ms"
+	},
+	"Kyoosuk Hwang": {
+		"int_start": "2027 Spring",
+		"int_end": "",
+		"int_comment": "Integrated Ph.D. student",
+		"photo": "source/members/kyoosuk.jpg",
+        "type": "ms"
+	},
+	"Minhyeok Song": {
+		"int_start": "2027 Spring",
+		"int_end": "",
+		"int_comment": "Integrated Ph.D. student",
+		"photo": "source/members/minhyeok.jpg",
+        "type": "ms"
 	},
 	"Woosung Kim": {
-		"ms_start": "2026 Fall",
-		"ms_end": "current",
-		"ms_comment": "Integrated Ph.D. student",
+		"int_start": "2026 Fall",
+		"int_end": "present",
+		"int_comment": "Integrated Ph.D. student",
 		"photo": "source/members/woosung.jpg",
 		"web": "https://www.linkedin.com/in/woosung-kim-21958b17b/",
-        "member_now": "yes"
+        "type": "ms"
 	},
 	"Sunghyun Choi": {
 		"ms_start": "2026 Spring",
-		"ms_end": "current",
+		"ms_end": "present",
 		"ms_comment": "Master's student (dispatched from Samsung Research)",
 		"photo": "source/members/sunghyun.jpg",
-        "member_now": "yes"
+        "type": "ms"
 	},
 	"Soonho Kim": {
 		"ms_start": "2026 Spring",
-		"ms_end": "current",
+		"ms_end": "present",
 		"ms_comment": "Integrated Ph.D. student",
 		"photo": "source/members/soonho.jpg",
 		"web": "https://www.linkedin.com/in/soonho-kim",
-        "member_now": "yes"
+        "type": "ms"
 	},
 	"Jungi Hong": {
 		"ms_start": "2026 Spring",
-		"ms_end": "current",
+		"ms_end": "present",
 		"ms_comment": "Integrated Ph.D. student",
 		"photo": "source/members/jungi.jpg",
-        "member_now": "yes",
+        "type": "ms",
 		"web": "https://scholar.google.com/citations?user=JFXTcfQAAAAJ&hl=ko"
 	},
 	"Eunsung Cha": {
 		"ms_start": "2026 Spring",
-		"ms_end": "current",
+		"ms_end": "present",
 		"ms_comment": "Integrated Ph.D. student",
 		"photo": "source/members/eunsung.jpg",
-        "member_now": "yes",
+        "type": "ms",
 		"web": "https://scholar.google.com/citations?user=n-Fp9ccAAAAJ&hl=en"
 	},
 	"Jaeyun Jung": {
 		"ms_start": "2025 Fall",
-		"ms_end": "current",
+		"ms_end": "present",
 		"ms_comment": "Master's student",
 		"photo": "source/members/jaeyun.jpg",
 		"web": "https://cubec.link/",
-        "member_now": "yes"
+        "type": "ms"
 	},
 	"Minkyun Seo": {
 		"int_start": "2025 Fall",
-		"int_end": "current",
+		"int_end": "present",
 		"int_comment": "Integrated Ph.D. student",
 		"photo": "source/members/minkyun.jpeg",
 		"web": "https://minkyunseo.github.io",
-        "member_now": "yes"
+        "type": "phd"
 	},
 	"Daeun Lee": {
 		"ms_start": "2025 Spring",
@@ -96,7 +112,7 @@
 		"ms_comment": "Master's student",
 		"photo": "source/members/daeun.jpg",
 		"web": "https://www.linkedin.com/in/da-eun-lee-9a369427b",
-        "member_now": "no"
+        "type": "past"
 	},
 	"YoungJoong Kim": {
 		"ms_start": "2025 Spring",
@@ -104,129 +120,129 @@
 		"ms_comment": "Master's student",
 		"photo": "source/members/youngjoong_2026.jpg",
 		"web": "https://revsic.github.io/",
-        "member_now": "no"
+        "type": "past"
 	},
 	"Brent Zoomers": {
-		"ms_start": "2026 Fall",
-		"ms_end": "2027 Spring",
-		"ms_comment": "Visiting Ph.D. student",
+		"visit_start": "2026 Fall",
+		"visit_end": "2027 Spring",
+		"visit_comment": "Visiting Ph.D. student (Hasselt University)",
 		"photo": "source/members/brent.jpg",
 		"web": "https://brent-zoomers.github.io/",
-        "member_now": "yes"
+        "type": "visiting"
 	},
 	"Namtae Kim": {
 		"int_start": "2024 Fall",
 		"int_end": "2026 Summer",
-		"int_comment": "Masters student",
+		"int_comment": "Master's student",
 		"photo": "source/members/namtae.jpg",
-        "member_now": "no"
+        "type": "past"
 	},
 	"Joong-On Choi": {
 		"int_start": "2027 Spring",
-		"int_end": "current",
-		"int_comment": "Ph.D. student",
+		"int_end": "",
+		"int_comment": "Ph.D. student (dispatched from TESOLLO)",
 		"photo": "source/members/joongon.jpg",
 		"web": "https://www.tesollo.com",
-        "member_now": "yes"
+        "type": "phd"
 	},
 	"Hyedo Kim": {
 		"int_start": "2026 Fall",
-		"int_end": "current",
+		"int_end": "present",
 		"int_comment": "Ph.D. student",
 		"web": "https://www.linkedin.com/in/hyedo-kim-4128b0218/",
 		"photo": "source/members/hyedo.jpg",
-        "member_now": "yes"
+        "type": "phd"
 	},
 	"Sangmin Kim": {
 		"int_start": "2024 Spring",
-		"int_end": "current",
+		"int_end": "present",
 		"int_comment": "Integrated Ph.D. student",
 		"web": "https://nstar1125.github.io/",
 		"photo": "source/members/sangmin_2026.jpg",
-        "member_now": "yes"
+        "type": "phd"
 	},
 	"HyunJoon Lee": {
 		"int_start": "2024 Spring",
-		"int_end": "current",
+		"int_end": "present",
 		"int_comment": "Integrated Ph.D. student",
 		"web": "https://jjoonii.github.io/",
 		"photo": "source/members/hyunjoon.jpg",
-        "member_now": "yes"
+        "type": "phd"
 	},
 	"Daneul Kim": {
 		"ms_start": "2023 Fall",
-		"ms_end": "current",
+		"ms_end": "present",
 		"phd_start": "2025 Fall",
-		"phd_end": "current",
+		"phd_end": "present",
 		"ms_comment": "MS degree",
 		"phd_comment": "Ph.D. student",
 		"web": "https://carpedkm.github.io/",
 		"photo": "source/members/daneul.jpeg",
-        "member_now": "yes"
+        "type": "phd"
 	},
 	"Haebeom Jung": {
 		"int_start": "2023 Fall",
-		"int_end": "current",
+		"int_end": "present",
 		"int_comment": "Integrated Ph.D. student",
 		"web": "https://haebeom.com/",
 		"photo": "source/members/haebeom.jpg",
-        "member_now": "yes"
+        "type": "phd"
 	},
 	"Jinmo Kim": {
 		"int_start": "2023 Fall",
-		"int_end": "current",
+		"int_end": "present",
 		"int_comment": "Integrated Ph.D. student",
 		"web": "https://jinmo.kim/",
 		"photo": "source/members/jinmo.jpg",
-        "member_now": "yes"
+        "type": "phd"
 	},
 	"Joonghyuk Shin": {
 		"int_start": "2023 Fall",
-		"int_end": "current",
+		"int_end": "present",
 		"int_comment": "Integrated Ph.D. student",
 		"web": "https://joonghyuk.com/",
 		"photo": "source/members/joonghyuk_2026.jpg",
-        "member_now": "yes"
+        "type": "phd"
 	},
 	"Pierre E. Musacchio": {
 		"int_start": "2023 Fall",
-		"int_end": "current",
+		"int_end": "present",
 		"int_comment": "Integrated Ph.D. student",
 		"web": "https://pmusacchio.github.io",
 		"photo": "source/members/pierre.jpg",
-        "member_now": "yes"
+        "type": "phd"
 	},
 	"Cheolhong Min": {
 		"phd_start": "2024 Fall",
-		"phd_end": "current",
+		"phd_end": "present",
 		"phd_comment": "Ph.D. student",
 		"web": "https://cheolhong0916.github.io/",
 		"photo": "source/members/cheolhong_2026.jpg",
-        "member_now": "yes"
+        "type": "phd"
 	},
 	"In-Jae Lee": {
 		"phd_start": "2024 Fall",
-		"phd_end": "current",
+		"phd_end": "present",
 		"phd_comment": "Ph.D. student",
 		"web": "https://oliver0922.github.io/",
 		"photo": "source/members/injae.jpg",
-        "member_now": "yes"
+        "type": "phd"
 	},
 	"Seunguk Do": {
 		"phd_start": "2023 Fall",
-		"phd_end": "current",
+		"phd_end": "present",
 		"phd_comment": "Ph.D. student",
 		"web": "https://seunguk-do.github.io/",
 		"photo": "source/members/seunguk.jpg",
-        "member_now": "yes"
+        "type": "phd"
 	},
 	"Kanghee Lee": {
 		"phd_start": "2023 Fall",
-		"phd_end": "current",
+		"phd_end": "present",
 		"phd_comment": "Ph.D. student",
 		"web": "https://scholar.google.com/citations?user=s-haNkwAAAAJ",
 		"photo": "source/members/ganghee.jpeg",
-        "member_now": "yes"
+        "type": "phd"
 	},
 	"Jaeah Lee": {
 		"ms_start": "2024 Spring",
@@ -235,16 +251,16 @@
 		"web": "https://jaeah.me/",
 		"photo": "source/members/jaeah.jpeg",
 		"job": "Ph.D. student at Oxford VGG",
-		"member_now": "no"
+		"type": "past"
 	},
 	"Eun Sun Lee": {
 		"ms_start": "2025 Fall",
 		"ms_end": "2025 Winter",
-		"ms_comment": "Post. Doc. Researcher",
+		"ms_comment": "Postdoc Researcher",
 		"photo": "source/members/eunsun.jpg",
 		"web": "https://eunsunlee.github.io/",
 		"job": "Samsung Research",
-		"member_now": "no"
+		"type": "past"
 	},
 	"Dongmin You": {
 		"ms_start": "2022 Spring",
@@ -253,15 +269,15 @@
 		"job": "GenGenAI",
 		"web": "https://www.linkedin.com/in/you-dongmin-28297012b",
 		"photo": "source/members/dongmin.jpg",
-		"member_now": "no"
+		"type": "past"
 	},
 	"Jaesung Choe": {
 		"visit_period": "2023 Summer",
-        "visit_comment": "Post Doc. Researcher",
+        "visit_comment": "Postdoc Researcher",
 		"job": "NVIDIA",
 		"web": "https://jaesung-choe.github.io/",
 		"photo": "source/members/jaesung.jpg",
-		"member_now": "no"
+		"type": "past"
 	},
 	"Seoyeon Kim": {
 		"ms_start": "2022 Fall",
@@ -270,48 +286,48 @@
 		"job": "Pursuing Ph.D.",
 		"web": "https://yeon07.github.io/",
 		"photo": "source/members/seoyeon.jpg",
-		"member_now": "no"
+		"type": "past"
 	},
 	"Seungjoo Shin": {
 		"ms_start": "2021 Fall",
 		"ms_end": "2022 Winter",
 		"ms_comment": "MS degree (POSTECH)",
 		"phd_start": "2023 Fall",
-		"phd_end": "current",
+		"phd_end": "present",
 		"phd_comment": "Ph.D. student (POSTECH)",
 		"web": "https://seungjooshin.github.io",
 		"photo": "source/members/seungju.jpeg",
-		"member_now": "no"
+		"type": "past"
 	},
 	"Minji Seo": {
 		"ms_start": "2021 Fall",
-		"ms_end": "current",
+		"ms_end": "present",
 		"ms_comment": "Ph.D. student",
 		"photo": "source/members/minji.jpg",
-        "member_now": "yes",
+        "type": "phd",
 		"web": "https://scholar.google.com/citations?user=DsPmRBwAAAAJ&hl=ko"
 	},
 	"Kwonyoung Ryu": {
 		"phd_start": "2021 Spring",
-		"phd_end": "current",
+		"phd_end": "present",
 		"phd_comment": "Ph.D. student",
 		"web": "https://kwonyoung9120.github.io",
 		"photo": "source/members/kwon-young.jpg",
-        "member_now": "yes"
+        "type": "phd"
 	},
 	"Hoyong Kim": {
 		"ms_start": "2026 Spring",
-		"ms_end": "current",
-		"ms_comment": "Post. Doc. Researcher",
+		"ms_end": "present",
+		"ms_comment": "Postdoc Researcher",
 		"photo": "source/members/hoyong.jpg",
 		"web": "https://sites.google.com/view/hoyongkim",
-        "member_now": "yes"
+        "type": "postdoc"
 	},
 	"Bohwa Jeon": {
 		"ms_comment": "jeon1015 [at] snu.ac.kr",
 		"phd_comment": "Administrative Officer",
 		"photo": "source/members/admin.jpg",
-        "member_now": "yes"
+        "type": "admin"
 	},
 	"Jiye Kim": {
 		"ms_start": "2021 Spring",
@@ -320,7 +336,7 @@
 		"job": "LG AI Research",
 		"web": "https://www.linkedin.com/in/jk3472",
 		"photo": "source/members/jiye.jpeg",
-		"member_now": "no"
+		"type": "past"
 	},
 	"Jinoh Cho": {
 		"ms_start": "2020 Fall",
@@ -329,7 +345,7 @@
 		"job": "Pursuing Ph.D.",
 		"web": "https://jinoh-cho.github.io/",
 		"photo": "source/members/jinoh.jpg",
-		"member_now": "no"
+		"type": "past"
 	}, 
 	"Seokjun Ahn": {
 		"ms_start": "2020 Fall",
@@ -338,7 +354,7 @@
 		"job": "Qualcomm Korea",
 		"web": "https://www.linkedin.com/in/seokjoon-ahn-36414b118",
 		"photo": "source/members/seokjun.jpg",
-		"member_now": "no"
+		"type": "past"
 	},
 	"Chunghyun Park": {
 		"ms_start": "2020 Spring",
@@ -347,10 +363,10 @@
 		"phd_start": "2022 Spring",
 		"phd_end": "2026 Spring",
 		"phd_comment": "Ph.D. (POSTECH)",
-		"job": "Post Doc. at POSTECH",
+		"job": "Postdoc at POSTECH",
 		"web": "https://chrockey.github.io/",
 		"photo": "source/members/chunghyun.jpg",
-		"member_now": "no"
+		"type": "past"
 	},
 	"Minguk Kang": {
 		"int_start": "2020 Spring",
@@ -359,7 +375,7 @@
 		"job": "Pika",
 		"web": "https://mingukkang.github.io/",
 		"photo": "source/members/minguk.jpg",
-		"member_now": "no"
+		"type": "past"
 	},
 	"Jaebong Jeong": {
 		"ms_start": "2019 Fall",
@@ -368,7 +384,7 @@
 		"web": "https://www.linkedin.com/in/jaebong-jeong-66265015b",
 		"photo": "source/members/jaebong.jpg",
         "job": "Playtag",
-		"member_now": "no"
+		"type": "past"
 	},
 	"Hyunmin Lee": {
 		"ms_start": "2019 Fall",
@@ -377,7 +393,7 @@
 		"job": "LG AI Research",
 		"web": "https://scholar.google.com/citations?user=aKVfs4QAAAAJ&hl=ko",
 		"photo": "source/members/hyunmin.jpg",
-		"member_now": "no"
+		"type": "past"
 	},
 	"Junha Lee": {
 		"ms_start": "2019 Fall",
@@ -389,6 +405,6 @@
 		"job": "SqueezeBits",
 		"web": "https://junha-l.github.io/",
 		"photo": "source/members/junha.jpeg",
-		"member_now": "no"
+		"type": "past"
 	}
 }

@@ -42,6 +42,56 @@
 </header>
 
 
+<style>
+  /* Add vertical padding so rows connect seamlessly without gaps (no rounded corners or white borders) */
+  .students-row > div.col-md-2 {
+    padding: 20px 8px;
+  }
+
+  /* Ph.D. program: soft light green */
+  .students-row > div.phd {
+    background-color: #f5fbf7;
+  }
+
+  /* Master's program: soft light yellow */
+  .students-row > div.ms {
+    background-color: #fefdf3;
+  }
+
+  /* Bottom legend layout */
+  .course-legend {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 16px;
+    margin-top: 12px;
+    font-size: 0.9rem;
+    color: #555;
+  }
+
+  .legend-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  /* Legend color swatches: slightly richer pastel tones with border for visibility */
+  .legend-box {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    border: 1px solid rgba(0, 0, 0, 0.25);
+  }
+
+  .legend-box.phd {
+    background-color: #e3f5ea;
+  }
+
+  .legend-box.ms {
+    background-color: #fdf6cc;
+  }
+</style>
+
 <div class="container mt-4">
 	<div class="row gx-4 gy-4">
 		<div class="col-md-12 text-center">
@@ -153,7 +203,7 @@
 </div>
 <div class="container mt-4">
 	<div class="row gx-4 gy-4">
-		<h3>Members</h3>
+		<h3>Admin / Postdoc</h3>
 		<div class="col-md-2 text-center">
 			<img src="source/members/admin.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
 			<h5>Bohwa Jeon</h5>
@@ -163,154 +213,226 @@
 		<div class="col-md-2 text-center">
 			<img src="source/members/hoyong.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
 			<h5><a href="https://sites.google.com/view/hoyongkim" target="_blank">Hoyong Kim</a></h5>
-			2026 Spring - current<br>
-			Post. Doc. Researcher<br>
+			2026 Spring - present<br>
+			Postdoc Researcher<br>
 		</div>
-		<div class="col-md-2 text-center">
+	</div>
+</div>
+<div class="container mt-4">
+	<hr class="py-1">
+</div>
+<div class="container mt-4">
+	<div class="row gx-4 gy-0 students-row">
+		<h3>Students</h3>
+		<div class="col-md-2 text-center phd">
 			<img src="source/members/kwon-young.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
 			<h5><a href="https://kwonyoung9120.github.io" target="_blank">Kwonyoung Ryu</a></h5>
-			2021 Spring - current<br>
+			2021 Spring - present<br>
 			Ph.D. student<br>
 		</div>
-		<div class="col-md-2 text-center">
+		<div class="col-md-2 text-center phd">
 			<img src="source/members/minji.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
 			<h5><a href="https://scholar.google.com/citations?user=DsPmRBwAAAAJ&hl=ko" target="_blank">Minji Seo</a></h5>
-			2021 Fall - current<br>
+			2021 Fall - present<br>
 			Ph.D. student<br>
 		</div>
-		<div class="col-md-2 text-center">
+		<div class="col-md-2 text-center phd">
 			<img src="source/members/ganghee.jpeg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
 			<h5><a href="https://scholar.google.com/citations?user=s-haNkwAAAAJ" target="_blank">Kanghee Lee</a></h5>
-			2023 Fall - current<br>
+			2023 Fall - present<br>
 			Ph.D. student<br>
 		</div>
-		<div class="col-md-2 text-center">
+		<div class="col-md-2 text-center phd">
 			<img src="source/members/seunguk.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
 			<h5><a href="https://seunguk-do.github.io/" target="_blank">Seunguk Do</a></h5>
-			2023 Fall - current<br>
+			2023 Fall - present<br>
 			Ph.D. student<br>
 		</div>
-		<div class="col-md-2 text-center">
+		<div class="col-md-2 text-center phd">
 			<img src="source/members/injae.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
 			<h5><a href="https://oliver0922.github.io/" target="_blank">In-Jae Lee</a></h5>
-			2024 Fall - current<br>
+			2024 Fall - present<br>
 			Ph.D. student<br>
 		</div>
-		<div class="col-md-2 text-center">
+		<div class="col-md-2 text-center phd">
 			<img src="source/members/cheolhong_2026.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
 			<h5><a href="https://cheolhong0916.github.io/" target="_blank">Cheolhong Min</a></h5>
-			2024 Fall - current<br>
+			2024 Fall - present<br>
 			Ph.D. student<br>
 		</div>
-		<div class="col-md-2 text-center">
+		<div class="col-md-2 text-center phd">
 			<img src="source/members/pierre.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
 			<h5><a href="https://pmusacchio.github.io" target="_blank">Pierre E. Musacchio</a></h5>
-			2023 Fall - current<br>
+			2023 Fall - present<br>
 			Integrated Ph.D. student<br>
 		</div>
-		<div class="col-md-2 text-center">
+		<div class="col-md-2 text-center phd">
 			<img src="source/members/joonghyuk_2026.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
 			<h5><a href="https://joonghyuk.com/" target="_blank">Joonghyuk Shin</a></h5>
-			2023 Fall - current<br>
+			2023 Fall - present<br>
 			Integrated Ph.D. student<br>
 		</div>
-		<div class="col-md-2 text-center">
+		<div class="col-md-2 text-center phd">
 			<img src="source/members/jinmo.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
 			<h5><a href="https://jinmo.kim/" target="_blank">Jinmo Kim</a></h5>
-			2023 Fall - current<br>
+			2023 Fall - present<br>
 			Integrated Ph.D. student<br>
 		</div>
-		<div class="col-md-2 text-center">
+		<div class="col-md-2 text-center phd">
 			<img src="source/members/haebeom.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
 			<h5><a href="https://haebeom.com/" target="_blank">Haebeom Jung</a></h5>
-			2023 Fall - current<br>
+			2023 Fall - present<br>
 			Integrated Ph.D. student<br>
 		</div>
-		<div class="col-md-2 text-center">
+		<div class="col-md-2 text-center phd">
 			<img src="source/members/daneul.jpeg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
 			<h5><a href="https://carpedkm.github.io/" target="_blank">Daneul Kim</a></h5>
-			2023 Fall - current<br>
+			2023 Fall - present<br>
 			MS degree<br>
-			2025 Fall - current<br>
+			2025 Fall - present<br>
 			Ph.D. student<br>
 		</div>
-		<div class="col-md-2 text-center">
+		<div class="col-md-2 text-center phd">
 			<img src="source/members/hyunjoon.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
 			<h5><a href="https://jjoonii.github.io/" target="_blank">HyunJoon Lee</a></h5>
-			2024 Spring - current<br>
+			2024 Spring - present<br>
 			Integrated Ph.D. student<br>
 		</div>
-		<div class="col-md-2 text-center">
+		<div class="col-md-2 text-center phd">
 			<img src="source/members/sangmin_2026.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
 			<h5><a href="https://nstar1125.github.io/" target="_blank">Sangmin Kim</a></h5>
-			2024 Spring - current<br>
+			2024 Spring - present<br>
 			Integrated Ph.D. student<br>
 		</div>
-		<div class="col-md-2 text-center">
+		<div class="col-md-2 text-center phd">
 			<img src="source/members/hyedo.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
 			<h5><a href="https://www.linkedin.com/in/hyedo-kim-4128b0218/" target="_blank">Hyedo Kim</a></h5>
-			2026 Fall - current<br>
+			2026 Fall - present<br>
 			Ph.D. student<br>
+		</div>
+		<div class="col-md-2 text-center phd">
+			<img src="source/members/joongon.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
+			<h5><a href="https://www.tesollo.com" target="_blank">Joong-On Choi</a></h5>
+			2027 Spring - <br>
+			Ph.D. student (dispatched from TESOLLO)<br>
+		</div>
+		<div class="col-md-2 text-center phd">
+			<img src="source/members/minkyun.jpeg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
+			<h5><a href="https://minkyunseo.github.io" target="_blank">Minkyun Seo</a></h5>
+			2025 Fall - present<br>
+			Integrated Ph.D. student<br>
+		</div>
+		<div class="col-md-2 text-center ms">
+			<img src="source/members/jaeyun.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
+			<h5><a href="https://cubec.link/" target="_blank">Jaeyun Jung</a></h5>
+			2025 Fall - present<br>
+			Master's student<br>
+		</div>
+		<div class="col-md-2 text-center ms">
+			<img src="source/members/eunsung.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
+			<h5><a href="https://scholar.google.com/citations?user=n-Fp9ccAAAAJ&hl=en" target="_blank">Eunsung Cha</a></h5>
+			2026 Spring - present<br>
+			Integrated Ph.D. student<br>
+		</div>
+		<div class="col-md-2 text-center ms">
+			<img src="source/members/jungi.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
+			<h5><a href="https://scholar.google.com/citations?user=JFXTcfQAAAAJ&hl=ko" target="_blank">Jungi Hong</a></h5>
+			2026 Spring - present<br>
+			Integrated Ph.D. student<br>
+		</div>
+		<div class="col-md-2 text-center ms">
+			<img src="source/members/soonho.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
+			<h5><a href="https://www.linkedin.com/in/soonho-kim" target="_blank">Soonho Kim</a></h5>
+			2026 Spring - present<br>
+			Integrated Ph.D. student<br>
+		</div>
+		<div class="col-md-2 text-center ms">
+			<img src="source/members/sunghyun.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
+			<h5>Sunghyun Choi</h5>
+			2026 Spring - present<br>
+			Master's student (dispatched from Samsung Research)<br>
+		</div>
+		<div class="col-md-2 text-center ms">
+			<img src="source/members/woosung.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
+			<h5><a href="https://www.linkedin.com/in/woosung-kim-21958b17b/" target="_blank">Woosung Kim</a></h5>
+			2026 Fall - present<br>
+			Integrated Ph.D. student<br>
+		</div>
+		<div class="col-md-2 text-center ms">
+			<img src="source/members/minhyeok.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
+			<h5>Minhyeok Song</h5>
+			2027 Spring - <br>
+			Integrated Ph.D. student<br>
+		</div>
+		<div class="col-md-2 text-center ms">
+			<img src="source/members/kyoosuk.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
+			<h5>Kyoosuk Hwang</h5>
+			2027 Spring - <br>
+			Integrated Ph.D. student<br>
+		</div>
+		<div class="col-md-2 text-center ms">
+			<img src="source/members/sion.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
+			<h5>Sion Lee</h5>
+			2027 Spring - <br>
+			Integrated Ph.D. student<br>
+		</div>
+		<div class="col-md-2 text-center ms">
+			<img src="source/members/minhyuk.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
+			<h5><a href="https://sisyphm.com/" target="_blank">Minhyuk Hwang</a></h5>
+			2027 Spring - <br>
+			Master's student<br>
+		</div>
+		<div class="col-md-2 text-center ms">
+			<img src="source/members/byungkyu.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
+			<h5>Byungkyu Kong</h5>
+			2027 Spring - <br>
+			Master's student<br>
+		</div>
+	</div>
+	<!-- legend -->
+	<div class="course-legend">
+		<div class="legend-item">
+			<span class="legend-box phd"></span>
+			<span>Ph.D. Course</span>
+		</div>
+		<div class="legend-item">
+			<span class="legend-box ms"></span>
+			<span>Master's Course</span>
+		</div>
+	</div>
+</div>
+<div class="container mt-4">
+	<hr class="py-1">
+</div>
+<div class="container mt-4">
+	<div class="row gx-4 gy-4">
+		<h3>Researchers</h3>
+		<!-- AUTOGEN::Researchers -->
+	</div>
+</div>
+<div class="container mt-4">
+	<hr class="py-1">
+</div>
+<div class="container mt-4">
+	<div class="row gx-4 gy-4">
+		<h3>Visiting Students</h3>
+		<div class="col-md-2 text-center">
+			<img src="source/members/enzo.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
+			<h5><a href="https://www.linkedin.com/in/henry-enzo/" target="_blank">Enzo Henry</a></h5>
+			2027 Spring - 2027 Summer<br>
+			Visiting Master's student (École Normale Supérieure Paris-Saclay)<br>
+		</div>
+		<div class="col-md-2 text-center">
+			<img src="source/members/hugo.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
+			<h5><a href="https://www.linkedin.com/in/hugo-planchat/" target="_blank">Hugo Planchat</a></h5>
+			2027 Spring - 2027 Fall<br>
+			Visiting Master's student (Université Paris-Saclay)<br>
 		</div>
 		<div class="col-md-2 text-center">
 			<img src="source/members/brent.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
 			<h5><a href="https://brent-zoomers.github.io/" target="_blank">Brent Zoomers</a></h5>
 			2026 Fall - 2027 Spring<br>
-			Visiting Ph.D. student<br>
-		</div>
-		<div class="col-md-2 text-center">
-			<img src="source/members/youngjoong_2026.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
-			<h5><a href="https://revsic.github.io/" target="_blank">YoungJoong Kim</a></h5>
-			2025 Spring - current<br>
-			Master's student<br>
-		</div>
-		<div class="col-md-2 text-center">
-			<img src="source/members/daeun.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
-			<h5><a href="https://www.linkedin.com/in/da-eun-lee-9a369427b" target="_blank">Daeun Lee</a></h5>
-			2025 Spring - current<br>
-			Master's student<br>
-		</div>
-		<div class="col-md-2 text-center">
-			<img src="source/members/minkyun.jpeg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
-			<h5><a href="https://minkyunseo.github.io" target="_blank">Minkyun Seo</a></h5>
-			2025 Fall - current<br>
-			Integrated Ph.D. student<br>
-		</div>
-		<div class="col-md-2 text-center">
-			<img src="source/members/jaeyun.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
-			<h5><a href="https://cubec.link/" target="_blank">Jaeyun Jung</a></h5>
-			2025 Fall - current<br>
-			Master's student<br>
-		</div>
-		<div class="col-md-2 text-center">
-			<img src="source/members/eunsung.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
-			<h5><a href="https://scholar.google.com/citations?user=n-Fp9ccAAAAJ&hl=en" target="_blank">Eunsung Cha</a></h5>
-			2026 Spring - current<br>
-			Integrated Ph.D. student<br>
-		</div>
-		<div class="col-md-2 text-center">
-			<img src="source/members/jungi.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
-			<h5><a href="https://scholar.google.com/citations?user=JFXTcfQAAAAJ&hl=ko" target="_blank">Jungi Hong</a></h5>
-			2026 Spring - current<br>
-			Integrated Ph.D. student<br>
-		</div>
-		<div class="col-md-2 text-center">
-			<img src="source/members/soonho.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
-			<h5><a href="https://www.linkedin.com/in/soonho-kim" target="_blank">Soonho Kim</a></h5>
-			2026 Spring - current<br>
-			Integrated Ph.D. student<br>
-		</div>
-		<div class="col-md-2 text-center">
-			<img src="source/members/sunghyun.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
-			<h5>Sunghyun Choi</h5>
-			2026 Spring - current<br>
-			Master's student (dispatched from Samsung Research)<br>
-		</div>
-		<div class="col-md-2 text-center">
-			<img src="source/members/woosung.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
-			<h5><a href="https://www.linkedin.com/in/woosung-kim-21958b17b/" target="_blank">Woosung Kim</a></h5>
-			2026 Fall - current<br>
-			Integrated Ph.D. student<br>
+			Visiting Ph.D. student (Hasselt University)<br>
 		</div>
 	</div>
 </div>
@@ -323,7 +445,7 @@
 		<div class="col-md-2 text-center">
 			<img src="source/members/franka.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
 			<h5>Franka Panda</h5>
-			A high-performance, 7-DOF robot, featuring precise torque sensors<br>
+			7-DOF robotic arm with precise torque sensors<br>
 		</div>
 		<div class="col-md-2 text-center">
 			<img src="source/members/open_manipulator_y.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
@@ -352,17 +474,29 @@
 </div>
 <div class="container mt-4">
 	<div class="row gx-4 gy-4">
-		<h3>Past members</h3>
+		<h3>Past Members</h3>
+		<div class="col-md-2 text-center">
+			<img src="source/members/daeun.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
+			<h5><a href="https://www.linkedin.com/in/da-eun-lee-9a369427b" target="_blank">Daeun Lee</a></h5>
+			2025 Spring - 2026 Winter<br>
+			Master's student<br>
+		</div>
+		<div class="col-md-2 text-center">
+			<img src="source/members/youngjoong_2026.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
+			<h5><a href="https://revsic.github.io/" target="_blank">YoungJoong Kim</a></h5>
+			2025 Spring - 2026 Winter<br>
+			Master's student<br>
+		</div>
 		<div class="col-md-2 text-center">
 			<img src="source/members/namtae.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
 			<h5>Namtae Kim</h5>
-			2024 Fall - 2026 Spring<br>
-			Masters student<br>
+			2024 Fall - 2026 Summer<br>
+			Master's student<br>
 		</div>
 		<div class="col-md-2 text-center">
 			<img src="source/members/jaeah.jpeg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
 			<h5><a href="https://jaeah.me/" target="_blank">Jaeah Lee</a></h5>
-			2024 Spring - 2026 Spring<br>
+			2024 Spring - 2025 Winter<br>
 			Master's student<br>
 			Ph.D. student at Oxford VGG<br>
 		</div>
@@ -370,21 +504,20 @@
 			<img src="source/members/eunsun.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
 			<h5><a href="https://eunsunlee.github.io/" target="_blank">Eun Sun Lee</a></h5>
 			2025 Fall - 2025 Winter<br>
-			Post. Doc. Researcher<br>
+			Postdoc Researcher<br>
 			Samsung Research<br>
 		</div>
 		<div class="col-md-2 text-center">
 			<img src="source/members/dongmin.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
 			<h5><a href="https://www.linkedin.com/in/you-dongmin-28297012b" target="_blank">Dongmin You</a></h5>
-			2022 Spring - 2023 Fall<br>
+			2022 Spring - 2023 Winter<br>
 			MS degree (POSTECH)<br>
 			GenGenAI<br>
 		</div>
 		<div class="col-md-2 text-center">
 			<img src="source/members/jaesung.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
 			<h5><a href="https://jaesung-choe.github.io/" target="_blank">Jaesung Choe</a></h5>
-			2023 Summer<br>
-			Post Doc. Researcher<br>
+			Postdoc Researcher<br>
 			NVIDIA<br>
 		</div>
 		<div class="col-md-2 text-center">
@@ -397,15 +530,15 @@
 		<div class="col-md-2 text-center">
 			<img src="source/members/seungju.jpeg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
 			<h5><a href="https://seungjooshin.github.io" target="_blank">Seungjoo Shin</a></h5>
-			2021 Fall - 2023 Spring<br>
+			2021 Fall - 2022 Winter<br>
 			MS degree (POSTECH)<br>
-			2023 Fall - current<br>
+			2023 Fall - present<br>
 			Ph.D. student (POSTECH)<br>
 		</div>
 		<div class="col-md-2 text-center">
 			<img src="source/members/jiye.jpeg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
 			<h5><a href="https://www.linkedin.com/in/jk3472" target="_blank">Jiye Kim</a></h5>
-			2021 Spring - 2022 Fall<br>
+			2021 Spring - 2022 Winter<br>
 			MS degree (POSTECH)<br>
 			LG AI Research<br>
 		</div>
@@ -426,11 +559,11 @@
 		<div class="col-md-2 text-center">
 			<img src="source/members/chunghyun.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">
 			<h5><a href="https://chrockey.github.io/" target="_blank">Chunghyun Park</a></h5>
-			2020 Spring - 2021 Fall<br>
+			2020 Spring - 2021 Winter<br>
 			MS degree (POSTECH)<br>
 			2022 Spring - 2026 Spring<br>
 			Ph.D. (POSTECH)<br>
-			Post Doc. at POSTECH<br>
+			Postdoc at POSTECH<br>
 		</div>
 		<div class="col-md-2 text-center">
 			<img src="source/members/minguk.jpg" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">

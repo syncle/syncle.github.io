@@ -1,6 +1,6 @@
 {
 	"Franka Panda": {
-		"comment": "A high-performance, 7-DOF robot, featuring precise torque sensors",
+		"comment": "7-DOF robotic arm with precise torque sensors",
 		"photo": "source/members/franka.jpg",
         "available_now": "yes"
 	},
