@@ -1,3 +1,4 @@
+
 {
     "2027":
     {
@@ -52,6 +53,17 @@
     "2026":
     {
         "papers": [
+            {
+                "language": "international",
+                "type": "arxiv",
+                "title": "SuperArt: Articulated Object Decomposition with Consistent Superquadrics",
+                "author": ["Daeun Lee", "Minkyun Seo", "Tiago Novello", "Elisabetta Fedele", "Jaesik Park*", "Francis Engelmann*"],
+                "venue": "2612.10413 (arXiv)",
+                "image": "publications/data/26_arxiv14.jpg",
+                "comment": "(*Joint corrresponding authors)",
+                "pdf": "https://arxiv.org/abs/2612.10413",
+                "web": "https://da-eun07.github.io/superart/"
+            },
             {
                 "language": "international",
                 "type": "arxiv",
