@@ -1,51 +1,94 @@
 <style>
-  /* Add vertical padding so rows connect seamlessly without gaps (no rounded corners or white borders) */
-  .students-row > div.col-md-2 {
-    padding: 20px 8px;
-  }
+	/* Add vertical padding so rows connect seamlessly without gaps (no rounded corners or white borders) */
+	.students-row > div.col-md-2 {
+		padding: 20px 8px;
+	}
 
-  /* Ph.D. program: soft light green */
-  .students-row > div.phd {
-    background-color: #f5fbf7;
-  }
+	.student-hl-phd {
+		background-color: #d0ebff;
+		color: #184e77;
+		padding: 0.1rem 0.45rem;
+		border-radius: 0.35rem;
+		display: inline-block;
+	}
 
-  /* Master's program: soft light yellow */
-  .students-row > div.ms {
-    background-color: #fefdf3;
-  }
+	.student-hl-ms {
+		background-color: #d8f3dc;
+		color: #1b5e20;
+		padding: 0.1rem 0.45rem;
+		border-radius: 0.35rem;
+		display: inline-block;
+	}
 
-  /* Bottom legend layout */
-  .course-legend {
-    display: flex;
-    justify-content: flex-end;
-    align-items: center;
-    gap: 16px;
-    margin-top: 12px;
-    font-size: 0.9rem;
-    color: #555;
-  }
+	.student-hl-postdoc {
+		background-color: #fff3bf;
+		color: #664d03;
+		padding: 0.1rem 0.45rem;
+		border-radius: 0.35rem;
+		display: inline-block;
+	}
 
-  .legend-item {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-  }
+	.student-hl-visiting {
+		background-color: #e5dbff;
+		color: #42277a;
+		padding: 0.1rem 0.45rem;
+		border-radius: 0.35rem;
+		display: inline-block;
+	}
 
-  /* Legend color swatches: slightly richer pastel tones with border for visibility */
-  .legend-box {
-    display: inline-block;
-    width: 14px;
-    height: 14px;
-    border: 1px solid rgba(0, 0, 0, 0.25);
-  }
+	.student-hl-researcher {
+		background-color: #ffe5cc;
+		color: #7c3f09;
+		padding: 0.1rem 0.45rem;
+		border-radius: 0.35rem;
+		display: inline-block;
+	}
 
-  .legend-box.phd {
-    background-color: #e3f5ea;
-  }
+	/* Bottom legend layout */
+	.course-legend {
+		display: flex;
+		justify-content: flex-end;
+		align-items: center;
+		gap: 16px;
+		margin-top: 12px;
+		font-size: 0.9rem;
+		color: #555;
+	}
 
-  .legend-box.ms {
-    background-color: #fdf6cc;
-  }
+	.legend-item {
+		display: flex;
+		align-items: center;
+		gap: 6px;
+	}
+
+	/* Legend color swatches unified with course highlight colors */
+	.legend-box {
+		display: inline-block;
+		width: 14px;
+		height: 14px;
+		border: 1px solid rgba(0, 0, 0, 0.25);
+		border-radius: 0.2rem;
+	}
+
+	.legend-box.phd {
+		background-color: #d0ebff;
+	}
+
+	.legend-box.ms {
+		background-color: #d8f3dc;
+	}
+
+	.legend-box.postdoc {
+		background-color: #fff3bf;
+	}
+
+	.legend-box.visiting {
+		background-color: #e5dbff;
+	}
+
+	.legend-box.researcher {
+		background-color: #ffe5cc;
+	}
 </style>
 
 <div class="container mt-4">

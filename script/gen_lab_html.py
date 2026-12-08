@@ -2,7 +2,19 @@ import json
 from util import dump_str_to_html_placeholder
 
 def dump_member_info(i, name):
-	temp = '%s' % ('			<h5><a href="%s" target="_blank">%s</a></h5>\n' % (i['web'], name) if 'web' in i else '			<h5>%s</h5>\n' % name) + \
+	if i['type'] == 'ms':
+		course = 'class="student-hl-ms"'
+	elif i['type'] == 'phd':
+		course = 'class="student-hl-phd"'
+	elif i['type'] == 'postdoc':
+		course = 'class="student-hl-postdoc"'
+	elif i['type'] == 'visiting':
+		course = 'class="student-hl-visiting"'
+	elif i['type'] == 'researcher':
+		course = 'class="student-hl-researcher"'
+	else:
+		course = ''
+	temp = '%s' % ('			<h5><a href="%s" target="_blank" %s>%s</a></h5>\n' % (i['web'], course, name) if 'web' in i else '			<h5><span %s>%s</span></h5>\n' % (course, name)) + \
 				'%s' % ('			' + i['ms_start'] if 'ms_start' in i else '') + \
 				'%s' % (' - ' + i['ms_end'] + '<br>\n' if 'ms_end' in i else '') + \
 				'%s' % ('			' + i['ms_comment'] + '<br>\n' if 'ms_comment' in i else '') + \
@@ -44,11 +56,11 @@ def write_students(input_path, output_path, data, autogen):
 	for idx, name in data_enumerate:
 		i = data[name]
 		if ('type' in i and i['type'] == 'ms'):
-			dump_str.append('		<div class="col-md-2 text-center ms">\n' + 
+			dump_str.append('		<div class="col-md-2 text-center">\n' + 
 							'			<img src="%s" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">\n' % i['photo'])
 			dump_str.append(dump_member_info(i, name))
 		if ('type' in i and i['type'] == 'phd'):
-			dump_str.append('		<div class="col-md-2 text-center phd">\n' + 
+			dump_str.append('		<div class="col-md-2 text-center">\n' + 
 							'			<img src="%s" class="rounded-circle img-thumbnail shadow mb-2 d-none d-md-block">\n' % i['photo'])
 			dump_str.append(dump_member_info(i, name))
 	dump_str_to_html_placeholder(input_path, output_path, autogen, dump_str)

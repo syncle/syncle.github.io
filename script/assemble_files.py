@@ -34,13 +34,13 @@ if __name__ == "__main__":
 	gen_page('index', 'Index')
 	os.remove('../source/html/index.html')
 	
-	# publications
-	gen_page('publications', 'Publications')	
-	gen_project_page('publications/identigram/', 'Identigram/Watermark Removal')
-	gen_project_page('publications/lightcalib/', 'Calibrating a Non-isotropic Near Point Light Source')
-	gen_project_page('publications/photoconsistency/', 'Color Consistency for Community Photo Collections')
-	gen_project_page('publications/depthups/', 'High Quality Depth Map Upsampling')
-	gen_project_page('publications/multiviewps/', 'Multiview Photometric Stereo')
+	# # publications
+	# gen_page('publications', 'Publications')	
+	# gen_project_page('publications/identigram/', 'Identigram/Watermark Removal')
+	# gen_project_page('publications/lightcalib/', 'Calibrating a Non-isotropic Near Point Light Source')
+	# gen_project_page('publications/photoconsistency/', 'Color Consistency for Community Photo Collections')
+	# gen_project_page('publications/depthups/', 'High Quality Depth Map Upsampling')
+	# gen_project_page('publications/multiviewps/', 'Multiview Photometric Stereo')
 
 	gen_page('lab', "Lab")
 	os.remove('../source/html/lab.html')
