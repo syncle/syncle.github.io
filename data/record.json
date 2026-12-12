@@ -56,6 +56,16 @@
             {
                 "language": "international",
                 "type": "arxiv",
+                "title": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing",
+                "author": ["Daneul Kim", "Masato Ishii", "Akio Hayakawa", "Takashi Shibuya", "Jaesik Park", "Yuki Mitsufuji"],
+                "venue": "2612.16694 (arXiv)",
+                "image": "publications/data/26_arxiv17.jpg",
+                "pdf": "https://arxiv.org/abs/2612.16694",
+                "web": "https://carpedkm.github.io/projects/slice/"
+            },
+            {
+                "language": "international",
+                "type": "arxiv",
                 "title": "SuperArt: Articulated Object Decomposition with Consistent Superquadrics",
                 "author": ["Daeun Lee", "Minkyun Seo", "Tiago Novello", "Elisabetta Fedele", "Jaesik Park*", "Francis Engelmann*"],
                 "venue": "2612.10413 (arXiv)",
@@ -180,7 +190,8 @@
                 "author": ["Joonghyuk Shin", "Yicong Hong", "Jaesik Park", "Xun Huang"],
                 "venue": "2608.30692 (arXiv)",
                 "image": "publications/data/26_arxiv9.jpg",
-                "pdf": "https://arxiv.org/abs/2608.30692"
+                "pdf": "https://arxiv.org/abs/2608.30692",
+                "web": "https://joonghyuk.com/stateful-vwm-web/"
             },
             {
                 "language": "international",
