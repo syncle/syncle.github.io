@@ -6,6 +6,50 @@
             {
                 "language": "international",
                 "type": "conference",
+                "title": "Can Video World Models Track Unobserved World States?",
+                "author": ["Joonghyuk Shin", "Yicong Hong", "Jaesik Park", "Xun Huang"],
+                "venue": "Int. Conf. on Learning Representations (<b>ICLR</b>)",
+                "image": "publications/data/26_arxiv9.jpg",
+                "pdf": "https://arxiv.org/abs/2608.30692",
+                "web": "https://joonghyuk.com/stateful-vwm-web/"
+            },
+            {
+                "language": "international",
+                "type": "arxiv",
+                "title": "HARMONI: Aligning Human and Scene Priors for Multi-View 4D Reconstruction",
+                "author": ["Sangmin Kim", "Minhyuk Hwang", "Geonho Cha", "Dongyoon Wee", "Jaesik Park"],
+                "venue": "Int. Conf. on Learning Representations (<b>ICLR</b>)",
+                "image": "publications/data/26_arxiv4.jpg",
+                "web": "https://nstar1125.github.io/harmoni/",
+                "pdf": "http://arxiv.org/abs/2603.12789"
+            },
+            {
+                "language": "international",
+                "type": "conference",
+                "title": "SAS-LoD: Selective Attribute Sharing for Efficient Level-of-Detail Gaussian Splatting",
+                "author": ["Seungjoo Shin", "Jaesik Park", "Sunghyun Cho"],
+                "venue": "Int. Conf. on Learning Representations (<b>ICLR</b>)",
+                "image": "publications/data/27_iclr1.jpg"
+            },
+            {
+                "language": "international",
+                "type": "conference",
+                "title": "Beyond 2D Artifacts: Geometric Cues for AI-Generated Image Detection",
+                "author": ["Dayoung Kil", "Sangsu Yeo", "Jaesik Park", "Seong-heum Kim"],
+                "venue": "Int. Conf. on Learning Representations (<b>ICLR</b>)",
+                "image": "publications/data/27_iclr2.jpg"
+            },
+            {
+                "language": "international",
+                "type": "conference",
+                "title": "Mind the Evidence: LLM-Aligned Visual Token Compression for VLMs",
+                "author": ["Dayoung Kil", "Deepak Ghimire", "Seong-heum Kim", "Jaesik Park", "Yu-Wing Tai"],
+                "venue": "Int. Conf. on Learning Representations (<b>ICLR</b>)",
+                "image": "publications/data/27_iclr3.jpg"
+            },
+            {
+                "language": "international",
+                "type": "conference",
                 "title": "Frugal-GS: Democratizing Large-Scale 3DGS Training via Locality-Diversity Aware Image Reordering and Attribute-wise Sparse Adam",
                 "author": ["Dawoon Jeong", "Donghyun Lee", "Soonho Kim", "Jaesik Park", "Jae W. Lee", "Hongil Yoon"],
                 "venue": "The 41st Annual AAAI Conference on Artificial Intelligence (<b>AAAI</b>)",
@@ -185,16 +229,6 @@
             },
             {
                 "language": "international",
-                "type": "conference",
-                "title": "Can Video World Models Track Unobserved World States?",
-                "author": ["Joonghyuk Shin", "Yicong Hong", "Jaesik Park", "Xun Huang"],
-                "venue": "2608.30692 (arXiv)",
-                "image": "publications/data/26_arxiv9.jpg",
-                "pdf": "https://arxiv.org/abs/2608.30692",
-                "web": "https://joonghyuk.com/stateful-vwm-web/"
-            },
-            {
-                "language": "international",
                 "type": "journal",
                 "title": "Toward Zero-Shot Point Cloud Registration Across Diverse Scales, Scenes, and Sensor Setups",
                 "author": ["Hyungtae Lim*", "Minkyun Seo*", "Luca Carlone", "Jaesik Park"],
@@ -305,16 +339,6 @@
                 "venue": "2605.03337 (arXiv)",
                 "image": "publications/data/26_arxiv5.jpg",
                 "pdf": "http://arxiv.org/abs/2605.03337"
-            },
-            {
-                "language": "international",
-                "type": "arxiv",
-                "title": "HARMONI: Aligning Human and Scene Priors for Multi-View 4D Reconstruction",
-                "author": ["Sangmin Kim", "Minhyuk Hwang", "Geonho Cha", "Dongyoon Wee", "Jaesik Park"],
-                "venue": "2603.12789 (arXiv)",
-                "image": "publications/data/26_arxiv4.jpg",
-                "web": "https://nstar1125.github.io/harmoni/",
-                "pdf": "http://arxiv.org/abs/2603.12789"
             },
             {
                 "language": "international",
