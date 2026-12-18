@@ -29,7 +29,8 @@
                 "title": "SAS-LoD: Selective Attribute Sharing for Efficient Level-of-Detail Gaussian Splatting",
                 "author": ["Seungjoo Shin", "Jaesik Park", "Sunghyun Cho"],
                 "venue": "Int. Conf. on Learning Representations (<b>ICLR</b>)",
-                "image": "publications/data/27_iclr1.jpg"
+                "image": "publications/data/27_iclr1.jpg",
+                "web": "https://seungjooshin.github.io/SAS-LoD/"
             },
             {
                 "language": "international",
